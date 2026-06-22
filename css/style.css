@@ -1,0 +1,25 @@
+/* style.css */
+
+/* Banner Principal */
+.banner-section {
+    background: linear-gradient(to right, #112a46, #1c4576);
+    color: white;
+    padding: 80px 20px;
+    margin-bottom: 30px;
+}
+
+/* Padronização das imagens dos Cards da página principal */
+.card-img-top {
+    height: 220px;
+    object-fit: cover; /* Faz com que a imagem cubra o espaço sem distorcer as proporções */
+    object-position: center;
+}
+
+/* Efeito de hover suave nos cards */
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
